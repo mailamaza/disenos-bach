@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Descubrí bolsos y carteras elegidos para acompañarte todos los días. Comprá en Diseños Bach."
+    />
+    <meta name="theme-color" content="#f7f4ef" />
+    <title>Diseños Bach — Bolsos para todos los días</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23f7f4ef' stroke='%239c684e'/%3E%3Ctext x='20' y='27' text-anchor='middle' font-family='Georgia' font-size='22' fill='%239c684e'%3EB%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">Envíos a todo el país · Consultá por WhatsApp</div>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Diseños Bach, inicio">
+        <span class="brand-mark">B</span>
+        <span class="brand-name">diseños bach</span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#coleccion">Colección</a>
+        <a href="#nosotros">Nuestra esencia</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button class="cart-trigger" id="open-cart" type="button" aria-label="Abrir carrito">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6M10 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" /></svg>
+        <span class="cart-label">Mi bolsa</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">Accesorios con personalidad</span>
+          <h1>Tu estilo,<br /><em>en cada detalle.</em></h1>
+          <p>Encontrá ese bolso que te acompaña a todos lados. Diseños versátiles, detalles únicos y mucho para elegir.</p>
+          <a class="button button-dark" href="#coleccion">Explorar colección <span aria-hidden="true">↗</span></a>
+          <div class="hero-note"><span class="note-line"></span> Seleccionados para vos, en Salta</div>
+        </div>
+        <div class="hero-image-wrap">
+          <img
+            class="hero-image"
+            src="assets/cartera-roma.svg"
+            alt="Cartera de cuero en tonos cálidos"
+          />
+          <div class="hero-stamp"><span>NUEVA<br />COLECCIÓN</span><span class="stamp-star">✳</span></div>
+          <div class="hero-caption">Detalles que hacen<br />la diferencia.</div>
+        </div>
+        <span class="hero-index">01 — 04</span>
+      </section>
+
+      <section class="benefits" aria-label="Beneficios">
+        <div><span class="benefit-icon">✳</span><span>Diseños elegidos con amor</span></div>
+        <div><span class="benefit-icon">◇</span><span>Calidad para todos los días</span></div>
+        <div><span class="benefit-icon">↗</span><span>Envíos a todo el país</span></div>
+      </section>
+
+      <section class="collection section-shell" id="coleccion">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Encontrá tu favorito</span>
+            <h2>La colección</h2>
+          </div>
+          <p>Piezas para acompañarte<br />en cada plan.</p>
+        </div>
+        <div class="shop-controls">
+          <div class="category-tabs" role="group" aria-label="Filtrar por categoría">
+            <button class="category-tab active" data-category="Todos" type="button">Todos</button>
+            <button class="category-tab" data-category="Carteras" type="button">Carteras</button>
+            <button class="category-tab" data-category="Bolsos" type="button">Bolsos</button>
+            <button class="category-tab" data-category="Billeteras" type="button">Billeteras</button>
+          </div>
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 4.5 4.5" /></svg>
+            <input id="product-search" type="search" placeholder="Buscar producto" aria-label="Buscar producto" />
+          </label>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No encontramos productos. Probá con otra búsqueda.</p>
+      </section>
+
+      <section class="story" id="nosotros">
+        <div class="story-image">
+          <img src="assets/bolso-nomade.svg" alt="Bolso listo para acompañarte en una escapada" loading="lazy" />
+          <span class="story-image-label">Hecho para acompañarte</span>
+        </div>
+        <div class="story-copy">
+          <span class="eyebrow">Un toque especial</span>
+          <h2>Pequeños detalles.<br /><em>Grandes historias.</em></h2>
+          <p>En Diseños Bach creemos que los accesorios hablan de vos. Por eso elegimos cada pieza pensando en su estilo, su calidad y en todos esos momentos que van a compartir.</p>
+          <a class="text-link" href="#coleccion">Conocé la colección <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="contact-banner" id="contacto">
+        <div>
+          <span class="eyebrow">¿Necesitás una mano?</span>
+          <h2>Estamos para ayudarte<br />a elegir el tuyo.</h2>
+        </div>
+        <a class="button button-light" id="contact-link" href="#" target="_blank" rel="noopener noreferrer">Escribinos por WhatsApp <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#"><span class="brand-mark">B</span><span class="brand-name">diseños bach</span></a>
+      <p>Accesorios para acompañar tu estilo.</p>
+      <span>© <span id="year"></span> Diseños Bach</span>
+    </footer>
+
+    <div class="cart-backdrop" id="cart-backdrop"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Tu carrito" aria-hidden="true">
+      <div class="cart-header">
+        <div><span class="eyebrow">Tu selección</span><h2>Mi bolsa <span id="drawer-count">(0)</span></h2></div>
+        <button class="icon-button" id="close-cart" type="button" aria-label="Cerrar carrito">×</button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-empty" id="cart-empty">
+        <span class="empty-bag">◇</span>
+        <h3>Tu bolsa está esperando</h3>
+        <p>Sumá tus favoritos y los vas a encontrar acá.</p>
+        <button class="text-link" id="continue-shopping" type="button">Seguir mirando <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="cart-footer" id="cart-footer" hidden>
+        <div class="cart-total"><span>Subtotal</span><strong id="cart-total">$0</strong></div>
+        <p>El envío se coordina al confirmar tu pedido.</p>
+        <a class="button button-dark checkout-button" id="checkout-link" href="#" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

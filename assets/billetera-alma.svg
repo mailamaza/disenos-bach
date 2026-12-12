@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e9e0d4"/><stop offset="1" stop-color="#cbbbaa"/></linearGradient>
+    <linearGradient id="wallet" x2="1" y2="1"><stop stop-color="#b5825f"/><stop offset="1" stop-color="#80523d"/></linearGradient>
+  </defs>
+  <rect width="700" height="900" fill="url(#bg)"/>
+  <path d="M0 630q200-110 400-4t300 1v273H0z" fill="#d9cbbb"/>
+  <circle cx="520" cy="192" r="134" fill="#f5eee4" opacity=".58"/>
+  <ellipse cx="350" cy="686" rx="192" ry="28" fill="#514334" opacity=".18"/>
+  <g transform="rotate(-8 350 450)">
+    <rect x="180" y="296" width="344" height="334" rx="28" fill="#76503c" opacity=".23"/>
+    <rect x="166" y="278" width="344" height="334" rx="28" fill="url(#wallet)"/>
+    <path d="M166 414h344v172q0 26-26 26H192q-26 0-26-26z" fill="#a36f4f"/>
+    <path d="M166 414h344" stroke="#d1a17c" stroke-width="4"/>
+    <rect x="438" y="395" width="28" height="57" rx="8" fill="#d0ab71"/>
+    <path d="M203 324h270" stroke="#d7b494" stroke-width="3" opacity=".6"/>
+    <text x="336" y="534" text-anchor="middle" fill="#ead5c1" font-family="Georgia,serif" font-size="27" letter-spacing="8">ALMA</text>
+  </g>
+</svg>

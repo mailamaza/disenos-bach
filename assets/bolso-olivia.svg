@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e8e1d7"/><stop offset="1" stop-color="#c8bdae"/></linearGradient>
+    <linearGradient id="bag" x2="1" y2="1"><stop stop-color="#d0a675"/><stop offset=".5" stop-color="#b28252"/><stop offset="1" stop-color="#91643e"/></linearGradient>
+  </defs>
+  <rect width="700" height="900" fill="url(#bg)"/>
+  <circle cx="168" cy="210" r="123" fill="#f5eee5" opacity=".58"/>
+  <path d="M0 675q200-72 380 0t320-8v233H0z" fill="#ded4c8"/>
+  <ellipse cx="352" cy="735" rx="190" ry="31" fill="#4a3b2e" opacity=".2"/>
+  <path d="M244 337v-77q0-87 106-87t106 87v77" fill="none" stroke="#785436" stroke-width="20"/>
+  <path d="M172 338q0-24 28-24h300q28 0 28 24l18 312q2 46-43 46H197q-45 0-43-46z" fill="url(#bag)"/>
+  <path d="M166 388h368l5 62H161z" fill="#c59867"/>
+  <path d="M180 474h340v171H180z" fill="#bd8c59"/>
+  <path d="M193 478v163m314-163v163" stroke="#e4c291" stroke-width="3" opacity=".7"/>
+  <rect x="330" y="493" width="40" height="89" rx="9" fill="#78583c"/>
+  <rect x="339" y="508" width="22" height="57" rx="4" fill="#d2b178"/>
+  <text x="350" y="622" text-anchor="middle" fill="#f3dfc5" font-family="Georgia,serif" font-size="19" letter-spacing="6">OLIVIA</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900">
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e9e1d7"/><stop offset="1" stop-color="#cdbcae"/></linearGradient>
+    <linearGradient id="wallet" x2="1" y2="1"><stop stop-color="#b77e5e"/><stop offset="1" stop-color="#8f5d47"/></linearGradient>
+  </defs>
+  <rect width="700" height="900" fill="url(#bg)"/>
+  <circle cx="522" cy="204" r="122" fill="#f4ede3" opacity=".58"/>
+  <path d="M0 660q165-68 347 0t353-3v243H0z" fill="#dccfc1"/>
+  <ellipse cx="350" cy="706" rx="177" ry="27" fill="#4f4033" opacity=".19"/>
+  <g transform="rotate(7 350 450)">
+    <rect x="191" y="316" width="323" height="319" rx="52" fill="#744b3b" opacity=".2"/>
+    <rect x="177" y="299" width="323" height="319" rx="52" fill="url(#wallet)"/>
+    <path d="M193 365h292q22 0 22 23v173q0 28-28 28H193z" fill="#a96f51"/>
+    <path d="M196 372h284" stroke="#d7aa8a" stroke-width="3"/>
+    <path d="M466 411v141" stroke="#ddbf91" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="464" cy="482" r="15" fill="#ddbf91"/>
+    <path d="M222 332h227" stroke="#d5aa8b" stroke-width="3" opacity=".7"/>
+    <text x="326" y="523" text-anchor="middle" fill="#f0ddca" font-family="Georgia,serif" font-size="26" letter-spacing="8">NINA</text>
+  </g>
+</svg>
