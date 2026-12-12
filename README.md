@@ -2,6 +2,12 @@
 
 Tienda estática responsive para mostrar bolsos y carteras. El catálogo incluye productos de ejemplo; los pedidos se preparan en WhatsApp y el carrito se guarda en el navegador. Las ilustraciones SVG y las fuentes de sistema son locales para que la página no dependa de servicios externos.
 
+## Vista previa pública
+
+https://raw.githack.com/mailamaza/disenos-bach/main/index.html
+
+La vista previa la sirve un CDN de terceros desde el repositorio público.
+
 ## Personalización
 
 - Editá el arreglo `products` en `app.js` para actualizar productos, descripciones, precios e imágenes.
